@@ -1,6 +1,6 @@
 prompts:
 
-while (playerName == null || playerName == ""){
+            while (playerName == null || playerName == ""){
                     
                 
                 playerName = prompt("What is your name?", "Player");   
@@ -41,7 +41,7 @@ while (playerName == null || playerName == ""){
 functions:
 
 
-function mainloop(){// mainloop where the game runs the instructions
+        function mainloop(){// mainloop where the game runs the instructions
             restartTimer()
             
             if (restartKeyPressed == true){
