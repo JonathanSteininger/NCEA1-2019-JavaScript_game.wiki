@@ -7,3 +7,7 @@ a certain amount of bullets will bounce off walls while flying at the player, th
 
 the projectiles will come from one of three random positions and will go to one of those positions after it leaves the edge of the screen with a random new speed making it more random for the player.
 
+rules:
+the player can only move behind a designated line and cannot get beyond this area.
+using the console is of corse forbidden and is seen as humourus
+
