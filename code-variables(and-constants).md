@@ -13,34 +13,34 @@ variables:
         
         var scoreScreen = false;
         
-        var restart = 30;
+        var restart;
         
         //playerdata
-        var playerXpos = 35;
-        var playerYpos = 350;
-        var playerSize = 50;
-        var playerYspeed = 10;
-        var playerXspeed = 10;
-        var playerColor = '#39ff14';
+        var playerXpos;
+        var playerYpos;
+        var playerSize;
+        var playerYspeed;
+        var playerXspeed;
+        var playerColor';
         
-        var playerStartPos = [40,250];//(x,y)
+        var playerStartPos;
         var onetimer = true;
         //megaphone data
-        var megaphoneXpos = 600;
-        var megaphoneYpos = [100,250,400];
-        var megaphoneSize = 70;
+        var megaphoneXpos;
+        var megaphoneYpos];
+        var megaphoneSize;
         // all the key codes
-        const UP_KEY = 87;
-        const DOWN_KEY = 83;
-        const LEFT_KEY = 65;
-        const RIGHT_KEY = 68;
-        const RESTART_KEY = 82;
-        const UP_ARROW_KEY = 38;
-        const DOWN_ARROW_KEY = 40;
-        const LEFT_ARROW_KEY = 37;
-        const RIGHT_ARROW_KEY = 39;
-        const ENTER_KEY = 13;
-        const PAUSE_KEY = 80;
+        const UP_KEY  ;
+        const DOWN_KEY ;
+        const LEFT_KEY;
+        const RIGHT_KEY;
+        const RESTART_KEY;
+        const UP_ARROW_KEY;
+        const DOWN_ARROW_KEY;
+        const LEFT_ARROW_KEY;
+        const RIGHT_ARROW_KEY;
+        const ENTER_KEY;
+        const PAUSE_KEY;
         var upKeyPressed = false;
         var downKeyPressed = false;
         var leftKeyPressed = false;
@@ -50,40 +50,40 @@ variables:
         var enterKeyPressed = false;
         //pause menu configuration
         var singlePress = true;
-        var pauseChanger = 1;
+        var pauseChanger;
         //game stats
-        var Invincability = 0;
-        var lives = 1;
-        var score = 0;
-        var scoreIntervals = 4;
-        var maxBullets = 0;
+        var Invincability;
+        var lives;
+        var score;
+        var scoreIntervals;
+        var maxBullets;
         
         var img = new Image();   // Create new img element
         var singleLoadImg = true;
         //background img
         var backgroundImg = new Image();   // Create new img element
-        backgroundImg.src = "img/blue.jpg"
+        backgroundImg.src = ""
         //player img
         
         var bloonImg = new Image();
-        bloonImg.src = "img/squareballoon2.png"
+        bloonImg.src = ""
         
         var bloonImg2 = new Image();
-        bloonImg2.src = "img/squareballoon3.png"
+        bloonImg2.src = ""
         
         var bloonImg3 = new Image();
-        bloonImg3.src = "img/squareballoon4.png"
+        bloonImg3.src = ""
         //bullet img
         var bulletImg = new Image();
-        bulletImg.src = "img/ball.png"
+        bulletImg.src = ""
         
         var megaphoneImg = new Image();
-        megaphoneImg.src = "img/megaphone3.png"
+        megaphoneImg.src = ""
         //rope img
         var imgRope = new Image();
-        imgRope.src = "img/rope2.png"
-        var ropeSize = [20,0];//(width,length)
-        var ropePos = [200,0];//(x,y)
+        imgRope.src = ""
+        var ropeSize;
+        var ropePos;
         
         var playerColour = bloonImg;
 
